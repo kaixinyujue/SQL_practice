@@ -1,0 +1,13 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="SJK:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/SJK_jar</output-path>
+    <root id="archive" name="SJK.jar">
+      <element id="directory" name="META-INF">
+        <element id="file-copy" path="$PROJECT_DIR$/META-INF/MANIFEST.MF" />
+      </element>
+      <element id="module-output" name="SJK" />
+      <element id="extracted-dir" path="$PROJECT_DIR$/mysql-connector-java-8.0.28.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$PROJECT_DIR$/fastjson-1.2.79.jar" path-in-jar="/" />
+    </root>
+  </artifact>
+</component>
